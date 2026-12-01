@@ -169,7 +169,7 @@ public class Calculadora extends JFrame {
         // NOMBRES DE LOS INTEGRANTES
 
         JLabel lblIntegrantes = new JLabel(
-                "Abel Carranza - Wendy Gutierrez");
+                "");
 
         lblIntegrantes.setFont(
                 new Font("Arial", Font.BOLD, 13));
