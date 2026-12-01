@@ -76,12 +76,12 @@ public class MenuPrincipal extends JFrame {
         lblGrupo.setBounds(190, 165, 120, 40);
         contentPane.add(lblGrupo);
 
-        JLabel lblAbel = new JLabel("ABEL CARRANZA");
+        JLabel lblAbel = new JLabel("");
         lblAbel.setFont(new Font("Arial", Font.BOLD, 20));
         lblAbel.setBounds(340, 140, 350, 40);
         contentPane.add(lblAbel);
 
-        JLabel lblWendy = new JLabel("WENDY GUTIERREZ");
+        JLabel lblWendy = new JLabel("");
         lblWendy.setFont(new Font("Arial", Font.BOLD, 20));
         lblWendy.setBounds(340, 190, 350, 40);
         contentPane.add(lblWendy);
